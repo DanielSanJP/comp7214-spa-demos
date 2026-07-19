@@ -1,0 +1,18 @@
+# dependencies
+node_modules/
+
+# build output
+.next/
+dist/
+out/
+build/
+
+# local tooling (not part of the demos)
+shotter/
+.chrome-profile/
+
+# misc
+*.log
+.DS_Store
+.env*
+*.tsbuildinfo
